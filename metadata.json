@@ -1,0 +1,6 @@
+
+{
+  "name": "Gemini Flap",
+  "description": "A fully functional, high-performance Flappy Bird clone with a modern UI and difficulty settings.",
+  "requestFramePermissions": []
+}
